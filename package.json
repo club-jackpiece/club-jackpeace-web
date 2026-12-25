@@ -1,0 +1,31 @@
+{
+  "name": "club-jackpeace-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "CLUB JACKPEACE — 모바일 우선 웹앱(PWA). 인스타그램에서 바로 들어오는 방문자를 위한 클럽 잭피스.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
