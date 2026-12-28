@@ -12,6 +12,8 @@ const CATS: Array<{ value: string; label: string }> = [
   { value: 'ALL', label: 'ALL' },
   { value: 'OUTER', label: 'OUTER' },
   { value: 'TOP', label: 'TOP' },
+  { value: 'BOTTOM', label: 'BOTTOM' },
+  { value: 'BAG', label: 'BAG' },
   { value: 'HEADWEAR', label: 'HEADWEAR' },
   { value: 'SOLD', label: 'SOLD' },
 ];
