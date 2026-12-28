@@ -39,10 +39,16 @@ export function HomePage() {
 
   useRealtime(['posts', 'studios'], load);
 
-  const archivePreview = useMemo(
-    () => ARCHIVE.filter((it) => !it.sold).slice(0, 4),
-    []
-  );
+const HOME_FEATURED_IDS = ['jp-41', 'jp-40', 'jp-35', 'jp-24'];
+
+  const archivePreview = useMemo(() => {
+    const pinned = HOME_FEATURED_IDS.map((id) => ARCHIVE.find((it) => it.id === id && !it.sold)).filter(
+      (it): it is ArchiveItem => Boolean(it)
+    );
+    if (pinned.length >= 4) return pinned.slice(0, 4);
+    const rest = ARCHIVE.filter((it) => !it.sold && !HOME_FEATURED_IDS.includes(it.id));
+    return [...pinned, ...rest].slice(0, 4);
+  }, []);
 
   return (
     <div className="wrap page">
